@@ -1,0 +1,26 @@
+[project]
+name = "browserutils"
+version = "0.0.1"
+authors = [
+  { name="Ricardo Gonçalo", email="ri.a.p.goncalo@example.com" },
+]
+description = "An application that offers some utility commands for browser"
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+dependencies = [
+  "playwright",
+]
+
+[project.scripts]
+browserutils="browserutils.cli:browserutils"
+
+# [project.urls]
+# Homepage = "https://github.com/pypa/sampleproject"
+# Issues = "https://github.com/pypa/sampleproject/issues"
